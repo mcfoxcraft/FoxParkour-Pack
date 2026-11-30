@@ -10,11 +10,14 @@ produced from that source by `./release-pack.sh vX.Y.Z`.
 
 ## Current release
 
-**[v1.9.1](https://github.com/mcfoxcraft/FoxParkour-Pack/releases/tag/v1.9.1)** — SHA-1
-`6ea738baf69bddfd25fb6242950d50987c7a0f97`
+**[v1.11.0](https://github.com/mcfoxcraft/FoxParkour-Pack/releases/tag/v1.11.0)** — SHA-1
+`4875a1d218a26c87ed91a1a6f54266fd905c370a`
 
-The Wizard Staff cosmetic draws whole again: its 4-frame texture gets the `.png.mcmeta` it never had, so the runes
-animate instead of the staff showing as loose pieces (forum report 46827). Otherwise unchanged from v1.9.0.
+120 seasonal hats (spring, summer, fall and winter collections, 2024-2026) and the four Winter tools as off-hand
+cosmetics, plus the Christmas cosmetics (two Santa hats, a Santa toy, a candy cane bell, two Christmas backpacks),
+the Forge of Kingdoms and Christmas armour (helmets as hats, the other pieces as FoxGear looks), and the pause-screen
+logo kept clear of Back to Game. Bedrock players get the same items from Bedrock pack 1.11.0. (v1.10.0 was skipped so
+the Java and Bedrock packs share a version.)
 
 ## Serving it
 
