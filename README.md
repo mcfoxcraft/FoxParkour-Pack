@@ -10,14 +10,13 @@ produced from that source by `./release-pack.sh vX.Y.Z`.
 
 ## Current release
 
-**[v1.11.0](https://github.com/mcfoxcraft/FoxParkour-Pack/releases/tag/v1.11.0)** — SHA-1
-`4875a1d218a26c87ed91a1a6f54266fd905c370a`
+**[v1.11.1](https://github.com/mcfoxcraft/FoxParkour-Pack/releases/tag/v1.11.1)** — SHA-1
+`9441bc4d7355fa5cbd02d6061a09f137ffdccdde`
 
-120 seasonal hats (spring, summer, fall and winter collections, 2024-2026) and the four Winter tools as off-hand
-cosmetics, plus the Christmas cosmetics (two Santa hats, a Santa toy, a candy cane bell, two Christmas backpacks),
-the Forge of Kingdoms and Christmas armour (helmets as hats, the other pieces as FoxGear looks), and the pause-screen
-logo kept clear of Back to Game. Bedrock players get the same items from Bedrock pack 1.11.0. (v1.10.0 was skipped so
-the Java and Bedrock packs share a version.)
+Replay phantoms now show as half-transparent ghosts on 26.4 clients too. Before, they were barely visible there,
+because no ghost-shader overlay covered 26.4 (the `phantom_ghost_shader_26_4` overlay; pack formats up to 104).
+Everything else is as in v1.11.0: 120 seasonal hats, the four Winter tools as off-hand cosmetics, the Christmas
+cosmetics, and the Forge of Kingdoms and Christmas armour.
 
 ## Serving it
 
