@@ -10,24 +10,23 @@ produced from that source by `./release-pack.sh vX.Y.Z`.
 
 ## Current release
 
-**[v1.11.1](https://github.com/mcfoxcraft/FoxParkour-Pack/releases/tag/v1.11.1)** — SHA-1
-`9441bc4d7355fa5cbd02d6061a09f137ffdccdde`
+**[v1.12.0](https://github.com/mcfoxcraft/FoxParkour-Pack/releases/tag/v1.12.0)** — SHA-1
+`d384687b677ad17ca02efc0fc14afbf25ed19ff2`
 
-Replay phantoms now show as half-transparent ghosts on 26.4 clients too. Before, they were barely visible there,
-because no ghost-shader overlay covered 26.4 (the `phantom_ghost_shader_26_4` overlay; pack formats up to 104).
-Everything else is as in v1.11.0: 120 seasonal hats, the four Winter tools as off-hand cosmetics, the Christmas
-cosmetics, and the Forge of Kingdoms and Christmas armour.
+The Parkour menus have 246 refreshed icons, six new inventory backgrounds and captions
+for wide buttons. The difficulty faces match parkour.gg. The pack also levels the volume
+of finish jingles and retains the 26.4 replay ghost fix.
 
 ## Serving it
 
 ```properties
-resource-pack=https://github.com/mcfoxcraft/FoxParkour-Pack/releases/download/v1.0.0/foxparkour-resourcepack.zip
-resource-pack-sha1=6e410de1a0fe07fc0861c4e5a79c03590f8ccd54
+resource-pack=https://github.com/mcfoxcraft/FoxParkour-Pack/releases/download/v1.12.0/foxparkour-resourcepack.zip
+resource-pack-sha1=d384687b677ad17ca02efc0fc14afbf25ed19ff2
 resource-pack-id=b48ba020-7fdd-3439-bcb9-18ea951b9392
 require-resource-pack=false
 ```
 
-> **Do not point a live server at v1.0.0 on its own.** Cosmetics in this pack are addressed by the
+> **Use a compatible plugin and configuration.** Cosmetics in this pack are addressed by the
 > `minecraft:item_model` component, which only FoxParkour with
 > [PR #909](https://github.com/mcfoxcraft/FoxParkour/pull/909) writes, and only when the live
 > `cosmetics.yml` carries the `itemModel` keys. Pack, jar and config must land in the same restart —
