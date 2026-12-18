@@ -10,19 +10,19 @@ produced from that source by `./release-pack.sh vX.Y.Z`.
 
 ## Current release
 
-**[v1.13.0](https://github.com/mcfoxcraft/FoxParkour-Pack/releases/tag/v1.13.0)** — SHA-1
-`26b0474d8d6b49f1248590f0ce955b4357efe686`
+**[v1.14.0](https://github.com/mcfoxcraft/FoxParkour-Pack/releases/tag/v1.14.0)** — SHA-1
+`2b1004144a1fb63dd971cf895b87636d510d243b`
 
-Browse and the end of a run can now show large, numbered tiles with a short entry animation.
-Runs keep compact controls and the direction compass. The pack also includes Picks and My Runs
-artwork and welcome buttons in German, Spanish, French, Polish and Turkish. These features depend
-on the server's settings.
+The lobby now has labelled buttons for Play, Build, Duels, Menu, Party and Friends.
+Packs appears on key 7 when there's a pack to open. Store is in the Parkour Menu.
+Browse and the end of a run keep their large tiles. Runs keep compact controls and the compass.
+The server controls which features are enabled.
 
 ## Serving it
 
 ```properties
-resource-pack=https://github.com/mcfoxcraft/FoxParkour-Pack/releases/download/v1.13.0/foxparkour-resourcepack.zip
-resource-pack-sha1=26b0474d8d6b49f1248590f0ce955b4357efe686
+resource-pack=https://github.com/mcfoxcraft/FoxParkour-Pack/releases/download/v1.14.0/foxparkour-resourcepack.zip
+resource-pack-sha1=2b1004144a1fb63dd971cf895b87636d510d243b
 resource-pack-id=b48ba020-7fdd-3439-bcb9-18ea951b9392
 require-resource-pack=false
 ```
