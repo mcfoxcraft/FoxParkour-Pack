@@ -10,18 +10,19 @@ produced from that source by `./release-pack.sh vX.Y.Z`.
 
 ## Current release
 
-**[v1.12.0](https://github.com/mcfoxcraft/FoxParkour-Pack/releases/tag/v1.12.0)** — SHA-1
-`d384687b677ad17ca02efc0fc14afbf25ed19ff2`
+**[v1.13.0](https://github.com/mcfoxcraft/FoxParkour-Pack/releases/tag/v1.13.0)** — SHA-1
+`26b0474d8d6b49f1248590f0ce955b4357efe686`
 
-The Parkour menus have 246 refreshed icons, six new inventory backgrounds and captions
-for wide buttons. The difficulty faces match parkour.gg. The pack also levels the volume
-of finish jingles and retains the 26.4 replay ghost fix.
+Browse and the end of a run can now show large, numbered tiles with a short entry animation.
+Runs keep compact controls and the direction compass. The pack also includes Picks and My Runs
+artwork and welcome buttons in German, Spanish, French, Polish and Turkish. These features depend
+on the server's settings.
 
 ## Serving it
 
 ```properties
-resource-pack=https://github.com/mcfoxcraft/FoxParkour-Pack/releases/download/v1.12.0/foxparkour-resourcepack.zip
-resource-pack-sha1=d384687b677ad17ca02efc0fc14afbf25ed19ff2
+resource-pack=https://github.com/mcfoxcraft/FoxParkour-Pack/releases/download/v1.13.0/foxparkour-resourcepack.zip
+resource-pack-sha1=26b0474d8d6b49f1248590f0ce955b4357efe686
 resource-pack-id=b48ba020-7fdd-3439-bcb9-18ea951b9392
 require-resource-pack=false
 ```
